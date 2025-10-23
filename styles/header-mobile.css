@@ -1,0 +1,43 @@
+.header-top {
+  height: 34px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-top a,
+.header-top p {
+  font-size: 12px;
+  line-height: 16.2px;
+  color: white;
+}
+
+.header-top p {
+  text-align: center;
+}
+
+.header-top a {
+  font-weight: 500;
+}
+
+.header-bottom {
+  padding: 20px 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-left,
+.header-right,
+.user-actions,
+.search-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-logo {
+  font-size: 25.2px;
+  color: black;
+}

@@ -1,0 +1,256 @@
+@media (min-width: 1440px) {
+  .header-line {
+    margin: 0;
+  }
+  /* Location Style */
+  .location {
+    gap: 12px;
+    font-size: 16px;
+    padding: 30px 0;
+  }
+
+  .location span {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    line-height: 18.9px;
+    gap: 4px;
+  }
+
+  .location-active {
+    color: #000000;
+  }
+
+  /* Product Styles */
+  .product-container {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    padding-bottom: 70px;
+    gap: 40px;
+  }
+
+  .products-images-container {
+    display: flex;
+    flex-direction: row;
+    height: 483px;
+  }
+
+  .products-images-container img {
+    max-width: 444px;
+  }
+
+  .little-images {
+    display: grid;
+    max-width: 100%;
+    order: -1;
+    gap: 20px;
+  }
+
+  .little-images img {
+    height: 144px;
+  }
+
+  h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .price-container {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .regular-price {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  .discount-range {
+    background-color: #ff33331a;
+    color: #ff3333;
+    width: 58px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 64px;
+  }
+
+  .product-description {
+    font-size: 16px;
+    padding: 16px 0;
+  }
+
+  .choose-size {
+    display: flex;
+    gap: 20px;
+  }
+
+  .add-to-cart-container {
+    padding: 40px 0 0;
+    gap: 20px;
+  }
+
+  .quantity {
+    width: 170px;
+    height: 52px;
+  }
+
+  .add-to-cart {
+    width: 100%;
+    height: 52px;
+  }
+
+  /* Navigation Style */
+  .navigation {
+    padding-bottom: 20px;
+  }
+
+  .navigation li {
+    font-size: 20px;
+  }
+
+  /* Reviews Style */
+  .reviews-container {
+    padding-top: 30px;
+  }
+
+  .reviews-header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .reviews-cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0;
+  }
+
+  .desktop-review {
+    display: flex !important;
+  }
+
+  /* Also Like Style */
+  .also-like {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .also-like h2 {
+    font-size: 48px;
+    padding-bottom: 40px;
+  }
+
+  .also-like-wrapper {
+    max-width: 1250px;
+    margin: 0 auto;
+  }
+
+  .cards-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0;
+    padding-left: 0;
+  }
+
+  .card {
+    width: 295px;
+  }
+
+  .card h4 {
+    font-size: 20px;
+    padding: 10px 0;
+  }
+
+  .card-img {
+    width: 100%;
+    max-height: 298px;
+  }
+
+  .regular-price,
+  .discount-price {
+    font-size: 24px;
+  }
+
+  /* Footer Style */
+  .stay-updated-container {
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 64px;
+    margin-bottom: -105px;
+  }
+
+  .stay-updated-container h4 {
+    width: 554px;
+    font-size: 40px;
+  }
+
+  .email-input-container {
+    width: 349px;
+    height: 48px;
+  }
+
+  .stay-updated-container input {
+    font-size: 16px;
+  }
+
+  .stay-updated-container button {
+    width: 349px;
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .content-desktop-grid {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-bottom: 40px;
+  }
+
+  .content-top {
+    max-width: 248px;
+    min-width: 248px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    height: 177px;
+    justify-content: space-between;
+  }
+
+  .content-top p {
+    padding: 0px;
+  }
+
+  .footer-logo {
+    font-size: 33.45px;
+    line-height: 40.15px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    justify-items: end;
+    padding-bottom: 0px;
+  }
+
+  .footer-list {
+    justify-content: start;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

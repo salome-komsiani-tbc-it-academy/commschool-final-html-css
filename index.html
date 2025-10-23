@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/header-mobile.css" />
+    <link rel="stylesheet" href="./styles/header-desktop.css" />
+    <link rel="stylesheet" href="./styles/index-mobile.css" />
+    <link rel="stylesheet" href="./styles/index-desktop.css" />
+    <link rel="stylesheet" href="./styles/footer-mobile.css" />
+    <link rel="stylesheet" href="./styles/footer-desktop.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <p>
+          Sign up and get 20% off your first order.
+          <a href="#">Sign Up Now</a>
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="header-bottom">
+          <div class="header-left">
+            <img
+              class="burger-icon"
+              src="./assets/icons/hamburger-menu.svg"
+              alt="Menu icon"
+            />
+            <a class="header-logo" href="./index.html">SHOP.CO</a>
+          </div>
+
+          <nav>
+            <ul class="header-list">
+              <li>
+                <a href="#">Shop</a>
+                <img
+                  src="./assets/icons/dropdown-arrow.svg"
+                  alt="Arrow icon indicating submenu"
+                />
+              </li>
+              <li><a href="#">On Sale</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Brands</a></li>
+            </ul>
+          </nav>
+
+          <div class="desktop-search">
+            <img
+              src="./assets/icons/desktop-search.svg"
+              alt="Desktop search icon"
+            />
+            <input
+              type="search"
+              name="search"
+              id="search"
+              placeholder="Search for products"
+            />
+          </div>
+
+          <div class="header-right">
+            <div class="search-wrapper">
+              <img src="./assets/icons/search.svg" alt="Search icon" />
+            </div>
+
+            <div class="user-actions">
+              <a href="./pages/cart-page/cart.html">
+                <img src="./assets/icons/cart.svg" alt="Shopping cart icon"
+              /></a>
+              <img src="./assets/icons/profile.svg" alt="User profile icon" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-left">
+            <div class="hero-content">
+              <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+              <p>
+                Browse through our diverse range of meticulously crafted
+                garments, designed to bring out your individuality and cater to
+                your sense of style.
+              </p>
+              <button>Shop Now</button>
+            </div>
+
+            <div class="highlights">
+              <div class="row-1">
+                <div>
+                  <p class="statistic">200+</p>
+                  <span class="label">International Brands</span>
+                </div>
+                <div class="vertical-line"></div>
+                <div>
+                  <p class="statistic">2,000+</p>
+                  <span class="label">High-Quality Products</span>
+                </div>
+              </div>
+              <div class="vertical-line second"></div>
+              <div class="row-2">
+                <p class="statistic">30,000+</p>
+                <span class="label">Happy Customers</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <img
+              src="./assets/images/hero-background.png"
+              alt="hero hero-background"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="brand-wrapper">
+        <div class="brand-container">
+          <span
+            ><img src="./assets/images/versace-logo.png" alt="versace-logo"
+          /></span>
+          <span
+            ><img src="./assets/images/zara-logo.png" alt="zara-logo"
+          /></span>
+          <span
+            ><img src="./assets/images/gucci-logo.png" alt="gucci-logo"
+          /></span>
+          <span
+            ><img src="./assets/images/prada-logo.png" alt="prada-logo"
+          /></span>
+          <span
+            ><img src="./assets/images/ck-logo.png" alt="Calvin-clien-logo"
+          /></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- new arrivals section -->
+    <section class="new-arrivals-wrapper">
+      <div class="new-arrivals">
+        <h2>NEW ARRIVALS</h2>
+        <div class="cards-container">
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/t-shirt-with-tape-details.png"
+              alt="t-shirt-tape-dtails"
+            />
+
+            <div class="card-content">
+              <h3>T-shirt with Tape Details</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$120 </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/skinny-fit-jeans.png"
+              alt="skinny-fit-jeans"
+            />
+
+            <div class="card-content">
+              <h3>Skinny Fit Jeans</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$240 </span>
+                <del class="discount-from">$260 </del>
+                <span class="discount-range">-20% </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/checkered-shirt.png"
+              alt="checkered-shirt"
+            />
+
+            <div class="card-content">
+              <h3>Checkered Shirt</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$180 </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/sleeve-striped-t-shirt.png"
+              alt="sleeve-striped-t-shirt"
+            />
+
+            <div class="card-content">
+              <h3>Sleeve Striped T-shirt</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$130 </span>
+                <del class="discount-from">$160 </del>
+                <span class="discount-range">-30% </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button>View All</button>
+      </div>
+    </section>
+
+    <!-- horzontal line between section -->
+    <div class="container">
+      <hr class="hontalrizo-line-between-section" />
+    </div>
+
+    <!-- topsellings section -->
+    <section class="top-sellings-wrapper">
+      <div class="top-selling">
+        <h2>TOP SELLING</h2>
+        <div class="cards-container">
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/Vertical-Striped-Shirt.png"
+              alt="Vertical-Striped-Shirt"
+            />
+
+            <div class="card-content">
+              <h3>Vertical Striped Shirt</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating-t-shirt.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$120 </span>
+                <del class="discount-from">$232 </del>
+                <span class="discount-range">-20% </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/courage-graphic-t-shirt.png"
+              alt="courage-graphic-t-shirt"
+            />
+
+            <div class="card-content">
+              <h3>Courage Graphic T-shirt</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$145</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/loose-fit-bermuda-shorts.png"
+              alt="LOOSE-FIT-BERMUDA-SHORTS"
+            />
+
+            <div class="card-content">
+              <h3>Loose Fit Bermuda Shorts</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$80</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              class="card-img"
+              src="./assets/images/faded-skinny-jeans.png"
+              alt="FADED-SKINNY-JEANS"
+            />
+
+            <div class="card-content">
+              <h3>Faded Skinny Jeans</h3>
+              <span class="rating-container">
+                <img src="./assets/images/rating.png" alt="rating" />
+              </span>
+              <div class="price-container">
+                <span class="regular-price">$210 </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button>View All</button>
+      </div>
+    </section>
+
+    <!-- style section -->
+    <div class="container">
+      <div class="style-section">
+        <div class="style-heading-cont">
+          <h3>BROWSE BY DRESS STYLE</h3>
+        </div>
+
+        <div class="style-cards-container">
+          <div class="style-card casual">
+            <div class="content">
+              <span>Casual</span>
+            </div>
+          </div>
+
+          <div class="style-card formal">
+            <span>Formal</span>
+          </div>
+
+          <div class="style-card party">
+            <span>Party</span>
+          </div>
+
+          <div class="style-card gym">
+            <span>Gym</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="happy-customers">
+        <div class="happy-customers-heading">
+          <h3>OUR HAPPY CUSTOMERS</h3>
+          <div class="arrows-contaner">
+            <img
+              class="left"
+              src="./assets/icons/left-arrow.svg"
+              alt="arrow-left"
+            />
+            <img
+              class="right"
+              src="./assets/icons/right-arrow.svg"
+              alt="aroow-right"
+            />
+          </div>
+        </div>
+
+        <div class="happy-customers-cards-container">
+          <div class="half-card">
+            <img
+              src="./assets/images/left-blur-card.png"
+              alt="left-blur-card"
+            />
+          </div>
+          <div class="happy-customer-card">
+            <img src="./assets/images/stars.png" alt="stars" />
+            <span class="hc-card-heading">
+              sarah M.
+              <img src="./assets/icons/checkmark.svg" alt="check-icon" />
+            </span>
+            <p class="hc-description">
+              "I'm blown away by the quality and style of the clothes I received
+              from Shop.co. From casual wear to elegant dresses, every piece
+              I've bought has exceeded my expectations.”
+            </p>
+          </div>
+
+          <div class="happy-customer-card">
+            <img src="./assets/images/stars.png" alt="stars" />
+            <span class="hc-card-heading"
+              >Alex K.
+              <img src="./assets/icons/checkmark.svg" alt="check-icon" />
+            </span>
+            <p class="hc-description">
+              "Finding clothes that align with my personal style used to be a
+              challenge until I discovered Shop.co. The range of options they
+              offer is truly remarkable, catering to a variety of tastes and
+              occasions.”
+            </p>
+          </div>
+
+          <div class="happy-customer-card">
+            <img src="./assets/images/stars.png" alt="stars" />
+            <span class="hc-card-heading"
+              >James L..
+              <img src="./assets/icons/checkmark.svg" alt="check-icon" />
+            </span>
+            <p class="hc-description">
+              "As someone who's always on the lookout for unique fashion pieces,
+              I'm thrilled to have stumbled upon Shop.co. The selection of
+              clothes is not only diverse but also on-point with the latest
+              trends.”
+            </p>
+          </div>
+
+          <div class="half-card">
+            <img src="./assets/images/right-blur-card.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="stay-updated-container">
+        <h4>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h4>
+        <form action="#">
+          <div class="email-input-container">
+            <img src="./assets/icons/email.svg" alt="Email Icon" />
+            <input type="email" placeholder="Enter your email address" />
+          </div>
+          <button>Subscribe to Newsletter</button>
+        </form>
+      </div>
+
+      <div class="footer-content">
+        <div class="container content-desktop-grid">
+          <div class="content-top">
+            <a class="footer-logo" href="./index.html">SHOP.CO</a>
+            <p>
+              We have clothes that suits your style and which you’re proud to
+              wear. From women to men.
+            </p>
+            <span class="social-media">
+              <a href="#">
+                <img src="./assets/images/twitter.png" alt="twitter logo" />
+              </a>
+              <a href="#">
+                <img src="./assets/images/fb.png" alt="facebook logo" />
+              </a>
+              <a href="#">
+                <img src="./assets/images/instagram.png" alt="instagram logo" />
+              </a>
+              <a href="#">
+                <img src="./assets/images/github.png" alt="github logo" />
+              </a>
+            </span>
+          </div>
+
+          <div class="content-grid">
+            <ul class="footer-list">
+              <li>Company</li>
+              <li>About</li>
+              <li>Features</li>
+              <li>Works</li>
+              <li>Career</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>Help</li>
+              <li>Customer Support</li>
+              <li>Delivery Details</li>
+              <li>Terms & Conditionals</li>
+              <li>Pricivy & Policy</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>FAQ</li>
+              <li>Account</li>
+              <li>Manage Deliveries</li>
+              <li>Orders</li>
+              <li>Payment</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>RESOURCES</li>
+              <li>Free eBook</li>
+              <li>Works</li>
+              <li>Career</li>
+              <li>Youtube Playlist</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="hontalrizo-line-between-section footer-line" />
+        <div class="footer-bottom container">
+          <span class="copyright">© 2000-2021, All rights reserved</span>
+          <div class="payment-container">
+            <span class="payment">
+              <img src="./assets/images/visa.png" alt="Visa image" />
+            </span>
+            <span class="payment">
+              <img
+                src="./assets/images/mastercard.png"
+                alt="Mastercard image"
+              />
+            </span>
+            <span class="payment">
+              <img src="./assets/images/paypal.png" alt="PayPal image" />
+            </span>
+            <span class="payment">
+              <img src="./assets/images/apple-pay.png" alt="Apple Pay image" />
+            </span>
+            <span class="payment">
+              <img
+                src="./assets/images/google-pay.png"
+                alt="Google Pay image"
+              />
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+/* Desktop layout */
+@media (min-width: 1440px) {
+  .breadcrumbs {
+    margin-left: 100px;
+  }
+
+  .your-cart {
+    margin-left: 100px;
+  }
+
+  .cart-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 0px 100px 80px 100px;
+  }
+
+  .order-summary {
+    min-width: 505px;
+  }
+}

@@ -1,0 +1,322 @@
+/* hero-section style */
+.hero {
+  background-color: #f2f0f1;
+}
+.hero-content {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  padding-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 14px;
+  color: #00000099;
+  line-height: 20px;
+  padding-bottom: 16px;
+}
+
+.hero-content button {
+  width: 325px;
+  height: 52px;
+  border-radius: 62px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 16px;
+  align-items: center;
+  gap: 16px;
+}
+
+.row-1 {
+  display: flex;
+}
+
+.vertical-line {
+  width: 2px;
+  background-color: #0000001a;
+  height: 52px;
+  margin: 0 20px;
+}
+
+.statistic {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.label {
+  font-size: 12px;
+  line-height: 22px;
+  color: #00000099;
+}
+
+.hero-image-wrapper {
+  background-color: black;
+  height: auto;
+}
+
+.hero-image-wrapper img {
+  height: 100%;
+  width: 100%;
+}
+
+.brand-wrapper {
+  background-color: black;
+  height: 146px;
+  display: flex;
+}
+
+.brand-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 25px 16px;
+}
+
+/* new-arrivals section style */
+
+.new-arrivals-wrapper,
+.top-sellings-wrapper {
+  padding-top: 60px;
+}
+
+.new-arrivals h2,
+.top-selling h2 {
+  text-align: center;
+  font-size: 32px;
+  line-height: 38.4px;
+  padding-bottom: 20px;
+}
+
+.cards-container {
+  display: flex;
+  overflow-x: hidden;
+  gap: 20px;
+  padding-left: 16px;
+  overflow-y: hidden;
+}
+
+.card {
+  width: 200px;
+}
+
+.card-img {
+  max-height: 200px;
+}
+.card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  font-size: 16px;
+  line-height: 21.6px;
+  padding-bottom: 8px;
+  padding-top: 8px;
+}
+.price-container {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.regular-price {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.discount-from {
+  color: #00000066;
+  font-size: 20px;
+  font-weight: 700;
+}
+.discount-range {
+  background-color: #ff33331a;
+  color: #ff3333;
+  width: 42px;
+  height: 20px;
+  border-radius: 64px;
+}
+
+.new-arrivals button,
+.top-selling button {
+  width: 358px;
+  height: 46px;
+  border-radius: 62px;
+  margin-left: 8px;
+  background: none;
+  border: 1px solid #0000001a;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.hontalrizo-line-between-section {
+  height: 2px;
+  width: 100%;
+  color: #0000001a;
+  margin-bottom: 40px;
+}
+
+/* style-section style */
+
+.style-section {
+  background-color: #f0f0f0;
+  display: grid;
+  margin-left: 16px;
+  margin-right: 16px;
+  border-radius: 20px;
+  padding-top: 24px;
+}
+.style-heading-cont {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.style-section h3 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  width: 246px;
+  text-align: center;
+}
+.style-cards-container {
+  display: grid;
+  gap: 15px;
+  padding: 24px 0px;
+}
+.style-card {
+  position: relative;
+  height: 190px;
+}
+
+.style-card {
+  margin-left: 24px;
+  margin-right: 24px;
+  border-radius: 20px;
+  background-color: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.casual {
+  background-image: url("../assets/images/casual-dress.png");
+  background-size: 170%;
+  background-position-y: -85px;
+  background-position-x: -65px;
+  transform: scaleX(-1);
+}
+
+.formal {
+  background-image: url("../assets/images/formal-dress.png");
+  background-size: 200%;
+  background-position-y: -70px;
+  background-position-x: 25px;
+}
+
+.party {
+  background-image: url("../assets/images/party-dress.png");
+  background-position-y: -60px;
+  background-position-x: 60px;
+}
+
+.gym {
+  height: 190px;
+  background-image: url("../assets/images/gym-dress.png");
+  background-position-y: -95px;
+  background-position-x: 60px;
+}
+
+.style-card span {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32.4px;
+  color: #000000;
+}
+.content {
+  transform: scaleX(-1);
+  position: relative;
+}
+
+.style-card span {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32.4px;
+  color: #000000;
+  position: absolute;
+  top: 16px;
+  left: 24px;
+}
+
+/* happy customers style */
+.happy-customers-cards-container {
+  display: flex;
+  overflow-x: hidden;
+  gap: 20px;
+  padding-left: 16px;
+  padding-bottom: 40px;
+}
+.happy-customer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #0000001a;
+  padding: 24px;
+  border-radius: 20px;
+  min-width: 340px;
+}
+
+.happy-customers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 40px 19px;
+}
+
+.happy-customers-heading h3 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.arrows-contaner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.hc-card-heading {
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.hc-description {
+  font-size: 14px;
+  color: #00000099;
+  font-weight: 400;
+}
+
+.happy-customer-card img {
+  max-width: 100%;
+}

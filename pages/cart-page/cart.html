@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart</title>
+    <link rel="stylesheet" href="../../styles/reset.css" />
+    <link rel="stylesheet" href="../../styles/header-mobile.css" />
+    <link rel="stylesheet" href="../../styles/header-desktop.css" />
+    <link rel="stylesheet" href="./styles/cart-mobile.css" />
+    <link rel="stylesheet" href="./styles/cart-desktop.css" />
+    <link rel="stylesheet" href="../../styles/footer-mobile.css" />
+    <link rel="stylesheet" href="../../styles/footer-desktop.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <p>
+          Sign up and get 20% off your first order.
+          <a href="#">Sign Up Now</a>
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="header-bottom">
+          <div class="header-left">
+            <img
+              class="burger-icon"
+              src="../../assets/icons/hamburger-menu.svg"
+              alt="Menu icon"
+            />
+            <a class="header-logo" href="../../index.html">SHOP.CO</a>
+          </div>
+
+          <nav>
+            <ul class="header-list">
+              <li>
+                <a href="#">Shop</a>
+                <img
+                  src="../../assets/icons/dropdown-arrow.svg"
+                  alt="Arrow icon indicating submenu"
+                />
+              </li>
+              <li><a href="#">On Sale</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Brands</a></li>
+            </ul>
+          </nav>
+
+          <div class="desktop-search">
+            <img
+              src="../../assets/icons/desktop-search.svg"
+              alt="Desktop search icon"
+            />
+            <input
+              type="search"
+              name="search"
+              id="search"
+              placeholder="Search for products"
+            />
+          </div>
+
+          <div class="header-right">
+            <div class="search-wrapper">
+              <img src="../../assets/icons/search.svg" alt="Search icon" />
+            </div>
+
+            <div class="user-actions">
+              <a href="./cart.html">
+                <img src="../../assets/icons/cart.svg" alt="Shopping cart icon"
+              /></a>
+              <img
+                src="../../assets/icons/profile.svg"
+                alt="User profile icon"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li>
+            <img
+              src="../../assets/icons/breadcrumb-arrow.svg"
+              alt=""
+              class="breadcrumb-arrow"
+            />
+          </li>
+          <li><a href="/">Cart</a></li>
+        </ol>
+      </nav>
+
+      <div class="your-cart">
+        <h1>YOUR CART</h1>
+      </div>
+      <div class="cart-container">
+        <div class="cart-items">
+          <div class="cart-item">
+            <div class="item-image">
+              <img
+                src="../../assets/images/gradient-graphic-t-shirt.png"
+                alt="Gradient Graphic T-shirt"
+              />
+            </div>
+            <div class="item-content">
+              <div class="item-top">
+                <div>
+                  <div class="item-title">Gradient Graphic T-shirt</div>
+                  <div class="item-attrs">Size: Large<br />Color: White</div>
+                </div>
+                <div class="remove">
+                  <img
+                    src="./assets/icons/trash-can.svg"
+                    alt="trash can icon"
+                  />
+                </div>
+              </div>
+              <div class="item-bottom">
+                <div class="price">$145</div>
+                <div class="quantity">
+                  <button>-</button>
+                  <span>1</span>
+                  <button>+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="item-image">
+              <img
+                src="../../assets/images/checkered-shirt.png"
+                alt="Checkered Shirt"
+              />
+            </div>
+            <div class="item-content">
+              <div class="item-top">
+                <div>
+                  <div class="item-title">Checkered Shirt</div>
+                  <div class="item-attrs">Size: Medium<br />Color: Red</div>
+                </div>
+                <div class="remove">
+                  <img
+                    src="./assets/icons/trash-can.svg"
+                    alt="trash can icon"
+                  />
+                </div>
+              </div>
+              <div class="item-bottom">
+                <div class="price">$180</div>
+                <div class="quantity">
+                  <button>-</button>
+                  <span>1</span>
+                  <button>+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="item-image">
+              <img
+                src="../../assets/images/skinny-fit-jeans.png"
+                alt="Skinny Fit Jeans"
+              />
+            </div>
+            <div class="item-content">
+              <div class="item-top">
+                <div>
+                  <div class="item-title">Skinny Fit Jeans</div>
+                  <div class="item-attrs">Size: Large<br />Color: Blue</div>
+                </div>
+                <div class="remove">
+                  <img
+                    src="./assets/icons/trash-can.svg"
+                    alt="trash can icon"
+                  />
+                </div>
+              </div>
+              <div class="item-bottom">
+                <div class="price">$240</div>
+                <div class="quantity">
+                  <button>-</button>
+                  <span>1</span>
+                  <button>+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$565</span>
+          </div>
+          <div class="summary-row">
+            <span>Discount (-20%)</span>
+            <span class="discount">-$113</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span>$15</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span>$467</span>
+          </div>
+
+          <div class="promo">
+            <input type="text" placeholder="Add promo code" />
+            <button>Apply</button>
+          </div>
+
+          <button class="checkout">Go to Checkout →</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="stay-updated-container">
+        <h4>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h4>
+        <form action="#">
+          <div class="email-input-container">
+            <img src="../../assets/icons/email.svg" alt="Email Icon" />
+            <input type="email" placeholder="Enter your email address" />
+          </div>
+          <button>Subscribe to Newsletter</button>
+        </form>
+      </div>
+
+      <div class="footer-content">
+        <div class="container content-desktop-grid">
+          <div class="content-top">
+            <a class="footer-logo" href="../../index.html">SHOP.CO</a>
+            <p>
+              We have clothes that suits your style and which you’re proud to
+              wear. From women to men.
+            </p>
+            <span class="social-media">
+              <a href="#">
+                <img src="../../assets/images/twitter.png" alt="twitter logo" />
+              </a>
+              <a href="#">
+                <img src="../../assets/images/fb.png" alt="facebook logo" />
+              </a>
+              <a href="#">
+                <img
+                  src="../../assets/images/instagram.png"
+                  alt="instagram logo"
+                />
+              </a>
+              <a href="#">
+                <img src="../../assets/images/github.png" alt="github logo" />
+              </a>
+            </span>
+          </div>
+
+          <div class="content-grid">
+            <ul class="footer-list">
+              <li>Company</li>
+              <li>About</li>
+              <li>Features</li>
+              <li>Works</li>
+              <li>Career</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>Help</li>
+              <li>Customer Support</li>
+              <li>Delivery Details</li>
+              <li>Terms & Conditionals</li>
+              <li>Pricivy & Policy</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>FAQ</li>
+              <li>Account</li>
+              <li>Manage Deliveries</li>
+              <li>Orders</li>
+              <li>Payment</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>RESOURCES</li>
+              <li>Free eBook</li>
+              <li>Works</li>
+              <li>Career</li>
+              <li>Youtube Playlist</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="hontalrizo-line-between-section footer-line" />
+        <div class="footer-bottom container">
+          <span class="copyright">© 2000-2021, All rights reserved</span>
+          <div class="payment-container">
+            <span class="payment">
+              <img src="../../assets/images/Visa.png" alt="Visa image" />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/Mastercard.png"
+                alt="Mastercard image"
+              />
+            </span>
+            <span class="payment">
+              <img src="../../assets/images/Paypal.png" alt="PayPal image" />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/Apple-pay.png"
+                alt="Apple Pay image"
+              />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/google-pay.png"
+                alt="Google Pay image"
+              />
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

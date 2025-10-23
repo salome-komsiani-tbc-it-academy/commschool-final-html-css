@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Category Page</title>
+    <link rel="stylesheet" href="../../styles/reset.css" />
+    <link rel="stylesheet" href="../../styles/header-mobile.css" />
+    <link rel="stylesheet" href="../../styles/header-desktop.css" />
+    <link rel="stylesheet" href="./styles/cateogory-mobile.css" />
+    <link rel="stylesheet" href="./styles/category-desktop.css" />
+    <link rel="stylesheet" href="../../styles/footer-mobile.css" />
+    <link rel="stylesheet" href="../../styles/footer-desktop.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <p>
+          Sign up and get 20% off your first order.
+          <a href="#">Sign Up Now</a>
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="header-bottom">
+          <div class="header-left">
+            <img
+              class="burger-icon"
+              src="../../assets/icons/hamburger-menu.svg"
+              alt="Menu icon"
+            />
+            <a class="header-logo" href="../../index.html">SHOP.CO</a>
+          </div>
+
+          <nav>
+            <ul class="header-list">
+              <li>
+                <a href="#">Shop</a>
+                <img
+                  src="../../assets/icons/dropdown-arrow.svg"
+                  alt="Arrow icon indicating submenu"
+                />
+              </li>
+              <li><a href="#">On Sale</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Brands</a></li>
+            </ul>
+          </nav>
+
+          <div class="desktop-search">
+            <img
+              src="../../assets/icons/desktop-search.svg"
+              alt="Desktop search icon"
+            />
+            <input
+              type="search"
+              name="search"
+              id="search"
+              placeholder="Search for products"
+            />
+          </div>
+
+          <div class="header-right">
+            <div class="search-wrapper">
+              <img src="../../assets/icons/search.svg" alt="Search icon" />
+            </div>
+
+            <div class="user-actions">
+              <a href="../cart-page/cart.html">
+                <img src="../../assets/icons/cart.svg" alt="Shopping cart icon"
+              /></a>
+              <img
+                src="../../assets/icons/profile.svg"
+                alt="User profile icon"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <input type="checkbox" id="filters-toggle" class="visually-hidden" />
+
+      <!-- Breadcrumbs -->
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li>
+            <img
+              src="../../assets/icons/breadcrumb-arrow.svg"
+              alt=""
+              class="breadcrumb-arrow"
+            />
+          </li>
+          <li><a href="/">Casual</a></li>
+        </ol>
+      </nav>
+
+      <div class="catalog">
+        <div class="filters-overlay" aria-hidden="true"></div>
+
+        <aside id="filters-panel" class="filters" aria-label="Filters">
+          <div class="filters__head">
+            <h3 class="filters__title">Filters</h3>
+            <label
+              for="filters-toggle"
+              class="filters__close"
+              aria-label="Close filters"
+              >✕</label
+            >
+            <span class="filters-icon-desktop">
+              <img src="../../assets/images/filter.png" alt="Open filters" />
+            </span>
+          </div>
+
+          <form class="filters__content" action="#">
+            <fieldset class="filters__section filters__section--categories">
+              <div class="filters__categoryList">
+                <button type="button" class="filters__categoryItem">
+                  <span>T-shirts</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Shorts</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Shirts</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Hoodie</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Jeans</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filters__section filters__section--price">
+              <legend class="filters__legend">
+                <div class="filters__sectionTitle">
+                  <span class="filters__sectionHeading">Price</span>
+                  <img src="./assets/icons/arrow-up.svg" alt="toggle" />
+                </div>
+              </legend>
+
+              <div class="filters__priceBar">
+                <div class="filters__barTrack">
+                  <div class="filters__barSelected">
+                    <span class="filters__barDot filters__barDot--left"></span>
+                    <span class="filters__barDot filters__barDot--right"></span>
+                    <span class="filters__barLabel filters__barLabel--left"
+                      >$50</span
+                    >
+                    <span class="filters__barLabel filters__barLabel--right"
+                      >$100</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="filters__section filters__section--colors">
+              <legend class="filters__legend">
+                <div class="filters__sectionTitle">
+                  <span class="filters__sectionHeading">Colors</span>
+                  <img src="./assets/icons/arrow-up.svg" alt="toggle" />
+                </div>
+              </legend>
+
+              <div class="filters__colorGrid">
+                <button
+                  type="button"
+                  class="filters__swatch is-selected"
+                  style="background-color: #00c12b"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #f50606"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #f5dd06"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #f57906"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #06caf5"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch has-check"
+                  style="background-color: #063af5"
+                >
+                  <img src="./assets/icons/check.svg" alt="" />
+                </button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #7d06f5"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #f506a4"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #ffffff"
+                ></button>
+                <button
+                  type="button"
+                  class="filters__swatch"
+                  style="background-color: #000000"
+                ></button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filters__section filters__section--sizes">
+              <legend class="filters__legend">
+                <div class="filters__sectionTitle">
+                  <span class="filters__sectionHeading">Size</span>
+                  <img src="./assets/icons/arrow-up.svg" alt="toggle" />
+                </div>
+              </legend>
+
+              <div class="filters__sizeList">
+                <button type="button" class="filters__size">XXX-Small</button>
+                <button type="button" class="filters__size">X-Small</button>
+                <button type="button" class="filters__size">Small</button>
+                <button type="button" class="filters__size">Medium</button>
+                <button type="button" class="filters__size">Large</button>
+                <button type="button" class="filters__size">X-Large</button>
+                <button type="button" class="filters__size">XX-Large</button>
+                <button type="button" class="filters__size">3X-Large</button>
+                <button type="button" class="filters__size">4X-Large</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filters__section filters__section--styles">
+              <legend class="filters__legend">
+                <div class="filters__sectionTitle">
+                  <span class="filters__sectionHeading">Dress Style</span>
+                  <img src="./assets/icons/arrow-up.svg" alt="toggle" />
+                </div>
+              </legend>
+
+              <div class="filters__categoryList">
+                <button type="button" class="filters__categoryItem">
+                  <span>Casual</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Formal</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Party</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+                <button type="button" class="filters__categoryItem">
+                  <span>Gym</span
+                  ><img src="../../assets/icons/breadcrumb-arrow.svg" alt="" />
+                </button>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="filters__applyBtn">
+              Apply Filters
+            </button>
+          </form>
+        </aside>
+
+        <section class="filters-bar">
+          <div class="head-left">
+            <h2>Casual</h2>
+            <div class="head-right">
+              <p>Showing 1–10 of 100 Products</p>
+              <p class="hide-mobile sort-text">
+                Sort by: <span>Most Popular</span>
+              </p>
+            </div>
+          </div>
+          <label
+            for="filters-toggle"
+            class="filter-btn"
+            aria-controls="filters-panel"
+            aria-expanded="false"
+          >
+            <img src="../../assets/images/filter.png" alt="Open filters" />
+          </label>
+        </section>
+
+        <section class="products-container" aria-label="Products">
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/gradient-graphic-t-shirt.png"
+                alt="Gradient Graphic T-Shirt"
+              />
+            </div>
+            <h2>Gradient Graphic T-Shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/half-star.svg" alt="star" />
+              </div>
+              <div class="rating-score">3.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$145</span>
+              <span class="was desktop-hidden">$242</span>
+              <span class="pill desktop-hidden">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="./assets/images/polo-with-tipping.png"
+                alt="Polo with Tipping Details"
+              />
+            </div>
+            <h2>Polo with Tipping Details</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/half-star.svg" alt="star" />
+              </div>
+              <div class="rating-score">4.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$180</span>
+              <span class="was desktop-hidden">$242</span>
+              <span class="pill desktop-hidden">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/black-striped.png"
+                alt="Black Striped T-shirt"
+              />
+            </div>
+            <h2>Black Striped T-shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+              </div>
+              <div class="rating-score">4.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$120</span>
+              <span class="was">$150</span>
+              <span class="pill">-30%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/skinny-fit-jeans.png"
+                alt="Skinny Fit Jeans"
+              />
+            </div>
+            <h2>Skinny Fit Jeans</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/half-star.svg" alt="star" />
+              </div>
+              <div class="rating-score">3.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$240</span>
+              <span class="was">$160</span>
+              <span class="pill">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/checkered-shirt.png"
+                alt="Checkered Shirt"
+              />
+            </div>
+            <h2>Checkered Shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/half-star.svg" alt="star" />
+              </div>
+              <div class="rating-score">3.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$180</span>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/sleeve-striped-t-shirt.png"
+                alt="Sleeve Striped T-shirt"
+              />
+            </div>
+            <h2>Sleeve Striped T-shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/half-star.svg" alt="star" />
+              </div>
+              <div class="rating-score">4.5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$130</span>
+              <span class="was">$160</span>
+              <span class="pill">-30%</span>
+            </div>
+          </article>
+
+          <article class="product-card hide-mobile">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/vertical-striped-shirt.png"
+                alt="Vertical Striped Shirt"
+              />
+            </div>
+            <h2>Vertical Striped Shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+              </div>
+              <div class="rating-score">5/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$180</span>
+              <span class="was">$242</span>
+              <span class="pill">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card hide-mobile">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/courage-graphic-t-shirt.png"
+                alt="Courage Graphic Shirt"
+              />
+            </div>
+            <h2>Courage Graphic Shirt</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+              </div>
+              <div class="rating-score">4/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$212</span>
+              <span class="was desktop-hidden">$232</span>
+              <span class="pill desktop-hidden">-20%</span>
+            </div>
+          </article>
+
+          <article class="product-card hide-mobile">
+            <div class="product-image-wrapper">
+              <img
+                class="product-image"
+                src="../../assets/images/loose-fit-bermuda-shorts.png"
+                alt="Loose Fit Bermuda Shorts"
+              />
+            </div>
+            <h2>Loose Fit Bermuda Shorts</h2>
+            <div class="product-rating">
+              <div class="stars">
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+                <img src="./assets/icons/star.svg" alt="star" />
+              </div>
+              <div class="rating-score">3/5</div>
+            </div>
+            <div class="price">
+              <span class="now">$180</span>
+              <span class="was desktop-hidden">$242</span>
+              <span class="pill desktop-hidden">-20%</span>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <section class="pager">
+        <button class="btn" aria-label="Go to previous page">
+          <span class="icon">
+            <img src="../../assets/icons/left-arrow.svg" alt="" />
+          </span>
+          Previous
+        </button>
+
+        <div class="nums">
+          <div class="num active" aria-current="page">1</div>
+          <div class="num">2</div>
+          <div class="num hide-mobile">3</div>
+          <div class="num dots">...</div>
+          <div class="num hide-mobile">8</div>
+          <div class="num">9</div>
+          <div class="num">10</div>
+        </div>
+
+        <button class="btn" aria-label="Go to next page">
+          Next
+          <span class="icon">
+            <img src="../../assets/icons/right-arrow.svg" alt="" />
+          </span>
+        </button>
+      </section>
+    </main>
+    <footer>
+      <div class="stay-updated-container">
+        <h4>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h4>
+        <form action="#">
+          <div class="email-input-container">
+            <img src="../../assets/icons/email.svg" alt="Email Icon" />
+            <input type="email" placeholder="Enter your email address" />
+          </div>
+          <button>Subscribe to Newsletter</button>
+        </form>
+      </div>
+
+      <div class="footer-content">
+        <div class="container content-desktop-grid">
+          <div class="content-top">
+            <a class="footer-logo" href="../../index.html">SHOP.CO</a>
+            <p>
+              We have clothes that suits your style and which you’re proud to
+              wear. From women to men.
+            </p>
+            <span class="social-media">
+              <a href="#">
+                <img src="../../assets/images/twitter.png" alt="twitter logo" />
+              </a>
+              <a href="#">
+                <img src="../../assets/images/fb.png" alt="facebook logo" />
+              </a>
+              <a href="#">
+                <img
+                  src="../../assets/images/instagram.png"
+                  alt="instagram logo"
+                />
+              </a>
+              <a href="#">
+                <img src="../../assets/images/github.png" alt="github logo" />
+              </a>
+            </span>
+          </div>
+
+          <div class="content-grid">
+            <ul class="footer-list">
+              <li>Company</li>
+              <li>About</li>
+              <li>Features</li>
+              <li>Works</li>
+              <li>Career</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>Help</li>
+              <li>Customer Support</li>
+              <li>Delivery Details</li>
+              <li>Terms & Conditionals</li>
+              <li>Pricivy & Policy</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>FAQ</li>
+              <li>Account</li>
+              <li>Manage Deliveries</li>
+              <li>Orders</li>
+              <li>Payment</li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>RESOURCES</li>
+              <li>Free eBook</li>
+              <li>Works</li>
+              <li>Career</li>
+              <li>Youtube Playlist</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="hontalrizo-line-between-section footer-line" />
+        <div class="footer-bottom container">
+          <span class="copyright">© 2000-2021, All rights reserved</span>
+          <div class="payment-container">
+            <span class="payment">
+              <img src="../../assets/images/Visa.png" alt="Visa image" />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/Mastercard.png"
+                alt="Mastercard image"
+              />
+            </span>
+            <span class="payment">
+              <img src="../../assets/images/Paypal.png" alt="PayPal image" />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/Apple-pay.png"
+                alt="Apple Pay image"
+              />
+            </span>
+            <span class="payment">
+              <img
+                src="../../assets/images/google-pay.png"
+                alt="Google Pay image"
+              />
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

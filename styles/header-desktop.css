@@ -1,0 +1,69 @@
+@media (min-width: 1440px) {
+  .header-top {
+    height: 38px;
+  }
+
+  .header-left a {
+    font-size: 32px;
+  }
+
+  .header-top p {
+    font-size: 14px;
+  }
+  .header-bottom {
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 0px;
+  }
+  .search-wrapper,
+  .burger-icon {
+    display: none;
+  }
+  nav,
+  .desktop-search {
+    display: flex;
+  }
+
+  .header-list {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    min-width: 321px;
+  }
+
+  li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+
+  li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+  }
+
+  .desktop-search {
+    width: 570px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    border-radius: 62px;
+    gap: 12px;
+    padding-left: 16px;
+  }
+
+  .desktop-search input {
+    border: none;
+    background-color: #f0f0f0;
+    height: 100%;
+    width: 80%;
+    outline: none;
+  }
+
+  input:focus {
+    border: none;
+  }
+}
